@@ -4,8 +4,8 @@ Welcome to the CS498-Group8 wiki!
 The team meeting was held for 1 hour. 
 * Team discussed ideas for the project
 * Ideas included were: 
-** An automatic attendance counter that is based on the web
-** A resume building app that asks you questions, records your speech response, and automatically builds your resume
+* An automatic attendance counter that is based on the web
+* A resume building app that asks you questions, records your speech response, and automatically builds your resume
 * The team decided to pursue the resume building app 
 
 ## Attributions
