@@ -4,4 +4,4 @@
 * Discussed the python text-to-speech code structure and limitations
 # Actions 
 1. Evan will make the front-end outline using HTML/CSS
-2. Eura will work on making the back-end 
+2. Eura will work on integrating the python bot and the web interface.
