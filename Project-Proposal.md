@@ -26,7 +26,7 @@ We will integrate the python bot and the web interface. This will be the "bare b
 We will refine any existing problems and add additional functionailities (different resume template options, career pathways, etc)
 
 ## Team skills: 
-* Tej:  Python speech-to-text API
+* Tej:  Python speech-to-text
 * Evan: front-end web development 
 * Kyle: front-end web development and testing 
 *Eura: back-end web development, integration
