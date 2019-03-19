@@ -8,12 +8,12 @@ The meeting was held for
 - interface enhanced
 - iteration 2 ready 
 
-# Things we discussed during the meeting:
+# Things we discussed and worked on during the meeting:
 
 - Page additions to the website
 - Answer documentation
 - Answer to PDF documentation
 - Enhanced the Interface
-
+- speech-to-text language changed from python to Javascript 
 
 
