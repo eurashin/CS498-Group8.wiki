@@ -1,6 +1,6 @@
 # 3/19/2019 meeting minutes
 
-The meeting was held for 
+The meeting was held for 2 hours
 
 # Progress since last meeting:
 
