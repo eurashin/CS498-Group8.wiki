@@ -12,5 +12,3 @@ The meeting was held for
 - Page additions to the website
 - Enhanced the Interface
 - Test cases and scenarios discussed
-
-https://www.guru99.com/accessing-forms-in-webdriver.html
