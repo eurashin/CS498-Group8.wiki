@@ -1,6 +1,6 @@
 # 4/2/2019 meeting minutes
 
-The meeting was held for 2 hours
+The meeting was held for 
 
 # Progress since last meeting:
 
@@ -11,4 +11,6 @@ The meeting was held for 2 hours
 
 - Page additions to the website
 - Enhanced the Interface
-- 
+- Test cases and scenarios discussed
+
+
