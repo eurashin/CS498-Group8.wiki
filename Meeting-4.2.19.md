@@ -1,6 +1,6 @@
 # 4/2/2019 meeting minutes
 
-The meeting was held for 
+The meeting was held for 90 minutes
 
 # Progress since last meeting:
 
