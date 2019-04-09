@@ -63,7 +63,7 @@
 * Unit (Story Points): 6
 * Description: Enable users to pick and choose what sections to include in their resumes, such as awards, experience, education, etc. The webpage should display a form to get these requests from the user and create a resume based on these requests.
 
-### Title: Enable Users to Edit a Previous Resume 
+### Title: Host Resume Builder Online
 * Priority: 9
-* Unit (Story Points): 15
-* Description: Allow users to edit previous resumes that they have created.  
+* Unit (Story Points): 20
+* Description: Host the website on a server. Make sure the server is secure (https) to allow for user preferences with microphone access to be saved.  
