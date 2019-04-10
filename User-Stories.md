@@ -46,7 +46,7 @@
 ### Title: Web App Integration 
 * Priority: 1
 * Unit (Story Points): 47 
-* Description: The application should be accessible to the user without downloading any software.
+* Description: The application should be accessible to the user without downloading any software. Make sure the server is secure (https) to allow for user preferences with microphone access to be saved.  
 
 ### Title: Review and Edit Resume 
 * Priority: 3
@@ -62,8 +62,3 @@
 * Priority: 6
 * Unit (Story Points): 6
 * Description: Enable users to pick and choose what sections to include in their resumes, such as awards, experience, education, etc. The webpage should display a form to get these requests from the user and create a resume based on these requests.
-
-### Title: Host Resume Builder Online
-* Priority: 9
-* Unit (Story Points): 20
-* Description: Host the website on a server. Make sure the server is secure (https) to allow for user preferences with microphone access to be saved.  
