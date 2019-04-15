@@ -30,7 +30,7 @@
 * Description: Enable the user to describe each of their sections within their resume with a bulleted list of descriptions for each project, work experience, etc. 
 
 ### Title: Aesthetics
-* Priority: 12
+* Priority: 11
 * Unit (Story Points): 3
 * Description: Web page should be welcoming and colorful and should include a coherent color scheme that is not black and white. 
 
@@ -51,12 +51,12 @@
 * Unit (Story Points): 9
 * Description: Output final resume as a pdf file that the user can print straight from the web browser. 
 
+### Title: User Accounts
+* Priority: 9
+* Unit (Story Points): 40
+* Description: Implement a database to allow users to create an account to store multiple resumes that they can make.
+
 ### Title: Add Links to Resume
 * Priority: 10
 * Unit (Story Points): 2 
 * Description: Allow users to embed hyperlinks to their personal website, LinkedIn profile, GitHub, etc.
-
-### Title: User Accounts
-* Priority: 11
-* Unit (Story Points): 40
-* Description: Implement a database to allow users to create an account to store multiple resumes that they can make.
