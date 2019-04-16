@@ -31,6 +31,13 @@
 * Unit (Story Points): 3
 * Description: Provide users with a variety of unique resume templates to help them stand out.
 
+* Task A: Search for the resume templates that are highly used by people so the user audience of this web app can be expanded.
+
+* Task B: Make sure that the code is implemented in a way that we can reduce the need of refactoring and the functions can be used multiple times. 
+
+* Task C: Get the template ready.
+
+
 ### Title: Background Noise/Microphone Quality (DONE)
 * Priority: 8
 * Unit (Story Points): 10
