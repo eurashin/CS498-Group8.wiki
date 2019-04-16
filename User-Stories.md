@@ -96,6 +96,15 @@ Server must be secure so that it saves the user's microphone permissions. Create
 * Unit (Story Points): 5
 * Description: Allow users to edit their resumes before it is finalized and changed to pdf if there are any errors.
 
+    * Task A: Highlight Editable Elements with Box.
+        - All editable elements of the form should have a box drawn around them so the user will know which parts of the resume are editable. 
+
+    * Task B: Label Editable Elements.
+        - All editable elements of HTML page should have an ID associated with it to link it to the question and answer arrays in interview.js.
+
+    * Task C: Remove Box from Editable Elements on Export to PDF.
+        - All boxes present around editable elements should be removed when the user clicks on the 'Export Resume' so that the boxes do not show in the final resume PDF.
+
 ### Title: Output Resume as PDF (DONE)
 * Priority: 4
 * Unit (Story Points): 9
