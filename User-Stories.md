@@ -35,11 +35,11 @@
 * Unit (Story Points): 3
 * Description: Provide users with a variety of unique resume templates to help them stand out.
 
-* Task A: Search for the resume templates that are highly used by people so the user audience of this web app can be expanded.
+    * Task A: Find Appropriate Resume Templates 
+        - Search for the resume templates that are highly used by people so the user audience of this web app can be expanded.
 
-* Task B: Make sure that the code is implemented in a way that we can reduce the need of refactoring and the functions can be used multiple times. 
-
-* Task C: Get the template ready.
+    * Task B: Convert Resume Templates into HTML
+        - Create an HTML landing page for each resume template so that data from the answer arrays filled during the interview portion can be displayed appropriately on the HTML page.
 
 
 ### Title: Background Noise/Microphone Quality (DONE)
