@@ -26,6 +26,15 @@
 * Unit (Story Points): 30
 * Description: Program should be able to take user audio input from the microphone and accurately convert it to text format. 
 
+* Task A: Test Speech-To-Text's functionality in a quiet setting
+Get a basic speech-to-text function working and test for inputs in a quiet room. 
+
+* Task B: Test how much ambient noise makes a difference in the values read.
+With the previously implemented function, make sure what volume and mic setting works perfectly to test the inputs.
+
+* Task C: Implement the settings:
+If any specific settings are required, add that to the description else and recommend the test settings so this feature can be used optimally. 
+
 ### Title: Unique Resume Templates (DONE)
 * Priority: 7
 * Unit (Story Points): 3
@@ -112,4 +121,3 @@ Server must be secure so that it saves the user's microphone permissions. Create
 * Priority: 10
 * Unit (Story Points): 2 
 * Description: Allow users to embed hyperlinks to their personal website, LinkedIn profile, GitHub, etc.
-
