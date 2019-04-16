@@ -85,6 +85,14 @@ Transition between HTML pages while maintaining the answers from the interview.
 * Unit (Story Points): 3
 * Description: Web page should be welcoming and colorful and should include a coherent color scheme that is not black and white. 
 
+* Task A: Search through different websites to get an idea of how the basic structure should look like.
+
+* Task B: Get a basic structure of the website outlook ready on paper. 
+
+* Task C: Convert the piece of drawing to reality through the implementation of HTML and CSS files. 
+
+* Task D: Enhance the color schemes and pictures for the main page, if needed.
+
 
 ## Iteration 3
 
