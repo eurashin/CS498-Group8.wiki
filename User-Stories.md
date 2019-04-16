@@ -21,10 +21,14 @@
 
 ## Iteration 1
 
-### Title: Accurate Text-to-Speech Bot (DONE)
+### Title: Accurate Speech-to-text Bot (DONE)
 * Priority: 2
 * Unit (Story Points): 30
-* Description: Program should be able to take user audio input from the microphone and accurately convert it to text format.  
+* Description: Most people have encountered a speech to text program that has been inaccurate in the past. We don't want our users to have that experience so we spent a long time ensuring that our speech to text was accurate. 
+
+* Task A: Downloading google speech-text kit and getting it up and running. We used javascript in tandem with the downloaded package.  
+
+* Task B: Test the accuracy by saying many different words and sounds and making any needed changes needed. 
 
 ### Title: Unique Resume Templates (DONE)
 * Priority: 7
