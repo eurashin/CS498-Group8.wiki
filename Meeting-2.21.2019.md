@@ -9,6 +9,6 @@
 * Evan and Eura worked on user stories and assigning story points and priorities.
 
 # Progress at Iteration 1
-* Completed a basic text-to-speech bot using Python APIs (met the goal as oulined in the project proposal)
+* Completed a basic text-to-speech bot using Python APIs (met the goal as outlined in the project proposal)
 * Started framework for web app development.
 * Developed and prioritized user stories for the project.
