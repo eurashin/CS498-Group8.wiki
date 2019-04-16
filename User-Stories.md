@@ -91,17 +91,17 @@ Server must be secure so that it saves the user's microphone permissions. Create
 * Priority: 4
 * Unit (Story Points): 9
 * Description: Output final resume as a pdf file that the user can print straight from the web browser.
-Task A: Search for appropriate JS Libraries
-Need to find JS libraries that will convert our HTML page to PDF that will work with our code.
+    * Task A: Search for appropriate JS Libraries
+        Need to find JS libraries that will convert our HTML page to PDF that will work with our code.
 
-Task B: Store and Include jsPDF and html2canvas files.
-Create a directory for jsPDF and html2canvas files and include them in HTML pages. 
+    * Task B: Store and Include jsPDF and html2canvas files.
+        Create a directory for jsPDF and html2canvas files and include them in HTML pages. 
 
-Task C: Convert HTML to PDF.
-Write a function that will convert an HTML page to PDF using jsPDF and html2canvas. The function is written in form.js.
+    * Task C: Convert HTML to PDF.
+        Write a function that will convert an HTML page to PDF using jsPDF and html2canvas. The function is written in form.js.
 
-Task D: Testing the HTML to PDF function.
-We need to make sure that when clicking on the "Export to PDF" button, the PDF that downloads is an accurate copy of the resume template that is shown on the HTML page. 
+    * Task D: Testing the HTML to PDF function.
+        We need to make sure that when clicking on the "Export to PDF" button, the PDF that downloads is an accurate copy of the resume template that is shown on the HTML page. 
 
 ### Title: User Accounts (FOR FUTURE)
 * Priority: 9
