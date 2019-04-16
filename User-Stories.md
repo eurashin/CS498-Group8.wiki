@@ -24,16 +24,7 @@
 ### Title: Accurate Text-to-Speech Bot (DONE)
 * Priority: 2
 * Unit (Story Points): 30
-* Description: Program should be able to take user audio input from the microphone and accurately convert it to text format. 
-
-* Task A: Test Speech-To-Text's functionality in a quiet setting.
-Get a basic speech-to-text function working and test for inputs in a quiet room. 
-
-* Task B: Test how much ambient noise makes a difference in the values read.
-With the previously implemented function, make sure what volume and mic setting works perfectly to test the inputs.
-
-* Task C: Implement the settings.
-If any specific settings are required, add that to the description else and recommend the test settings so this feature can be used optimally. 
+* Description: Program should be able to take user audio input from the microphone and accurately convert it to text format.  
 
 ### Title: Unique Resume Templates (DONE)
 * Priority: 7
@@ -44,6 +35,15 @@ If any specific settings are required, add that to the description else and reco
 * Priority: 8
 * Unit (Story Points): 10
 * Description: Program should be able to distinguish the user's voice from background noise. Microphone quality should not degrade the performance of the bot.
+
+* Task A: Test Speech-To-Text's functionality in a quiet setting.
+Get a basic speech-to-text function working and test for inputs in a quiet room. 
+
+* Task B: Test how much ambient noise makes a difference in the values read.
+With the previously implemented function, make sure what volume and mic setting works perfectly to test the inputs.
+
+* Task C: Implement the settings.
+If any specific settings are required, add that to the description else and recommend the test settings so this feature can be used optimally.
 
 ## Iteration 2
 
