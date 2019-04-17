@@ -47,14 +47,14 @@
 * Unit (Story Points): 10
 * Description: Program should be able to distinguish the user's voice from background noise. Microphone quality should not degrade the performance of the bot.
 
-* Task A: Test Speech-To-Text's functionality in a quiet setting.
-Get a basic speech-to-text function working and test for inputs in a quiet room. 
+    * Task A: Test Speech-To-Text's functionality in a quiet setting.
+        - Get a basic speech-to-text function working and test for inputs in a quiet room. 
 
-* Task B: Test how much ambient noise makes a difference in the values read.
-With the previously implemented function, make sure what volume and mic setting works perfectly to test the inputs.
+    * Task B: Test how much ambient noise makes a difference in the values read.
+        - With the previously implemented function, make sure what volume and mic setting works perfectly to test the inputs.
 
-* Task C: Implement the settings.
-If any specific settings are required, add that to the description else and recommend the test settings so this feature can be used optimally.
+    * Task C: Implement the settings.
+        - If any specific settings are required, add that to the description else and recommend the test settings so this feature can be used optimally.
 
 ## Iteration 2
 
@@ -62,18 +62,17 @@ If any specific settings are required, add that to the description else and reco
 * Priority: 5
 * Unit (Story Points): 20
 * Description: The program should display questions to obtain user input in text bubbles on the left side of the screen and user responses in text bubbles on the right side of the screen. There should be a maximum of five text bubbles on each side and the text within each bubble should shift up to make room for the next question/answer set.
-* Task A: Create data structures for storing questions and answers
-These structures must be dynamic because the questions can change based on resume type. Use arrays in JS to initialize and update. 
+    * Task A: Create data structures for storing questions and answers
+        - These structures must be dynamic because the questions can change based on resume type. Use arrays in JS to initialize and update. 
 
-* Task B: Make CSS for displaying interview
-Design a user-friendly interface that displays the questions and recorded answers during the interview. Should look similar to a "text conversation" on iMessage. 
+    * Task B: Make CSS for displaying interview
+         - Design a user-friendly interface that displays the questions and recorded answers during the interview. Should look similar to a "text conversation" on iMessage. 
 
-* Task C: Update the interface as questions are asked 
-Make the program update the displayed bubbles as the interview is conducted. JS heavy. 
+    * Task C: Update the interface as questions are asked 
+        - Make the program update the displayed bubbles as the interview is conducted. JS heavy. 
 
-* Task D: Store and send array of question answers to next page
-Transition between HTML pages while maintaining the answers from the interview. 
-
+    * Task D: Store and send array of question answers to next page
+        - Transition between HTML pages while maintaining the answers from the interview. 
 
 ### Title: Resume Sections (FOR FUTURE)
 * Priority: 6
@@ -85,14 +84,13 @@ Transition between HTML pages while maintaining the answers from the interview.
 * Unit (Story Points): 3
 * Description: Web page should be welcoming and colorful and should include a coherent color scheme that is not black and white. 
 
-* Task A: Search through different websites to get an idea of how the basic structure should look like.
+    * Task A: Search through different websites to get an idea of how the basic structure should look like.
 
-* Task B: Get a basic structure of the website outlook ready on paper. 
+    * Task B: Get a basic structure of the website outlook ready on paper. 
 
-* Task C: Convert the piece of drawing to reality through the implementation of HTML and CSS files. 
+    * Task C: Convert the piece of drawing to reality through the implementation of HTML and CSS files. 
 
-* Task D: Enhance the color schemes and pictures for the main page, if needed.
-
+    * Task D: Enhance the color schemes and pictures for the main page, if needed.
 
 ## Iteration 3
 
@@ -100,14 +98,14 @@ Transition between HTML pages while maintaining the answers from the interview.
 * Priority: 1
 * Unit (Story Points): 47 
 * Description: The application should be accessible to the user without downloading any software. Make sure the server is secure (https) to allow for user preferences with microphone access to be saved.  
-* Task A: Install and run Apache on VM 
-Apache will allow our VM to act as a server for the website. Make sure that the OpenStackVM interface allows for http (port 80) requests to the VM. 
+    * Task A: Install and run Apache on VM 
+        - Apache will allow our VM to act as a server for the website. Make sure that the OpenStackVM interface allows for http (port 80) requests to the VM. 
 
-* Task B: Make file paths relative
-Files should be placed in the "/var/www/html/" path and all references to images, files, etc. within the source code must be relative. 
+    * Task B: Make file paths relative
+        - Files should be placed in the "/var/www/html/" path and all references to images, files, etc. within the source code must be relative. 
 
-* Task C: Make website HTTPS
-Server must be secure so that it saves the user's microphone permissions. Create a self-signed certificate with OpenSSL and configure our Apache server to host this certificate. 
+    * Task C: Make website HTTPS
+        - Server must be secure so that it saves the user's microphone permissions. Create a self-signed certificate with OpenSSL and configure our Apache server to host this certificate. 
 
 
 ### Title: Review and Edit Resume (DONE)
