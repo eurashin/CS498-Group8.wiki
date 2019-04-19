@@ -14,5 +14,5 @@ This meeting was held for 90 minutes.
 * Check to see that everything is on GitHub and organized. (DONE)
 * Include documentation for the code and README.txt to describe how to run program.
 * Make sure code and tests are working.
-* Format and edit Wiki pages for consistency.
+* Format and edit Wiki pages for consistency. (DONE)
 * User Stories are listed and broken down into smaller tasks. (DONE)
