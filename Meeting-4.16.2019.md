@@ -11,8 +11,8 @@ This meeting was held for 90 minutes.
 * Eura is updating User Stories to include smaller tasks that were completed when working on User Stories. 
 
 # To Do After Meeting and Before Final Submission:
-* Check to see that everything is on GitHub and organized.
+* Check to see that everything is on GitHub and organized. (DONE)
 * Include documentation for the code and README.txt to describe how to run program.
 * Make sure code and tests are working.
 * Format and edit Wiki pages for consistency.
-* User Stories are listed and broken down into smaller tasks. 
+* User Stories are listed and broken down into smaller tasks. (DONE)
