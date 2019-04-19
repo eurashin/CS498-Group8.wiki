@@ -2,20 +2,20 @@
 
 ***
 ## Overview
-### Completed Tasks: 
-* Accurate Text-to-Speech Bot
-* Unique Resume Templates
-* Background Noise/Microphone Quality
-* Displaying Questions for User Input and User Responses
-* Aesthetics
-* Web App Integration
-* Review and Edit Resume
-* Output Resume as PDF
+### Completed User Stories: 
+* Web App Integration (1)
+* Accurate Text-to-Speech Bot (2)
+* Review and Edit Resume (3)
+* Output Resume as PDF (4)
+* Displaying Questions for User Input and User Responses (5)
+* Resume Sections (6)
+* Unique Resume Templates (7)
+* Background Noise/Microphone Quality (8)
+* Aesthetics (10)
 
-### For Future Tasks: 
-* Resume Sections 
-* User Accounts
-* Add Links to Resume
+### User Stories for the Future: 
+* User Accounts (9)
+* Add Links to Resume (11)
 
 ***
 
