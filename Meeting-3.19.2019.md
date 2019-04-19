@@ -1,19 +1,16 @@
-# 3/19/2019 meeting minutes
+# 3/19/2019 Meeting Minutes
 
-The meeting was held for 2 hours
+This meeting was held for 2 hours.
 
 # Progress since last meeting:
 
-- GUI up and running 
-- interface enhanced
-- iteration 2 ready 
+* GUI is up and running.
+* User interface now includes the interview speech bubbles for storing questions and user responses.
+* Ready for Iteration 2 presentation/demo.
 
 # Things we discussed and worked on during the meeting:
 
-- Page additions to the website
-- Answer documentation
-- Answer to PDF documentation
-- Enhanced the Interface
-- speech-to-text language changed from python to Javascript 
-
-
+* Page additions to the website.
+* Transferring user answers to display on HTML resume.
+* Convert HTML resume to PDF after the user is finished editing input.
+* Speech-to-Text language changed from Python to Javascript for better integration with web app.
