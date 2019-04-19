@@ -1,10 +1,10 @@
 # 4/9/2019 Meeting Minutes
 
-The meeting was held for 120 minutes.
+This meeting was held for 120 minutes.
 
 # Progress since last meeting:
 
-* Text to pdf implemented and is working. 
+* html to pdf function implemented and is working. 
 * Webpage has https/is more secure to save microphone settings.
 * All HTML resume templates are completed
 
