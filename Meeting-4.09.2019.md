@@ -4,7 +4,7 @@ This meeting was held for 120 minutes.
 
 # Progress since last meeting:
 
-* html to pdf function implemented and is working. 
+* HTML to PDF function implemented and is working. 
 * Webpage has https/is more secure to save microphone settings.
 * All HTML resume templates are completed
 
