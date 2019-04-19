@@ -26,9 +26,9 @@
 * Unit (Story Points): 30
 * Description: Most people have encountered a speech to text program that has been inaccurate in the past. We don't want our users to have that experience so we spent a long time ensuring that our speech to text was accurate. 
 
-* Task A: Downloading google speech-text kit and getting it up and running. We used javascript in tandem with the downloaded package.  
+    * Task A: Downloading google speech-text kit and getting it up and running. We used javascript in tandem with the downloaded package.  
 
-* Task B: Test the accuracy by saying many different words and sounds and making any needed changes needed. 
+    * Task B: Test the accuracy by saying many different words and sounds and making any needed changes needed. 
 
 ### Title: Unique Resume Templates (DONE)
 * Priority: 7
@@ -74,23 +74,33 @@
     * Task D: Store and send array of question answers to next page. <br/>
     Transition between HTML pages while maintaining the answers from the interview. 
 
-### Title: Resume Sections (FOR FUTURE)
+### Title: Resume Sections (DONE)
 * Priority: 6
 * Unit (Story Points): 20
 * Description: Enable the user to describe each of their sections within their resume with a bulleted list of descriptions for each project, work experience, etc. 
+
+    * Task A: Partitioning HTML Resume Templates. <br/>
+    Create HTML resume templates with well-defined sections for each component of the resume (work experience, education, etc.).
+
+    * Task B: Linking Each Section to the Interview. <br/>
+    Label each section of the resume so that the program running the interview portion of the program can easily identify which questions correspond with which section of the resume. 
 
 ### Title: Aesthetics (DONE)
 * Priority: 11
 * Unit (Story Points): 3
 * Description: Web page should be welcoming and colorful and should include a coherent color scheme that is not black and white. 
 
-    * Task A: Search through different websites to get an idea of how the basic structure should look like.
+    * Task A: Find Inspiration. <br/>
+    Search through different websites to get an idea of what the basic structure of our website should look like.
 
-    * Task B: Get a basic structure of the website outlook ready on paper. 
+    * Task B: Prepare a Draft of Website. <br/>
+    Get a basic structure of the website outlook ready on paper. 
 
-    * Task C: Convert the piece of drawing to reality through the implementation of HTML and CSS files. 
+    * Task C: Write Code. <br/>
+    Implement these ideas to create webpages using HTML and CSS. 
 
-    * Task D: Enhance the color schemes and pictures for the main page, if needed.
+    * Task D: Add Finishing Touches. <br/>
+    Enhance the color schemes and pictures for the main page if needed.
 
 ## Iteration 3
 
@@ -145,7 +155,22 @@
 * Unit (Story Points): 40 
 * Description: Implement a database to allow users to create an account to store multiple resumes that they can make.
 
+    * Task A: Log-In Page. <br/>
+    Create a log-in page for users to enter their credentials, allowing them to access their past resumes stored on the database.
+
+    * Task B: Choosing an Open Source Database Management System. <br/>
+    We need to choose a database management system to use for this project. 
+
+    * Task C: Implement Database. <br/>
+    Create a database that is linked to the log-in page and allows users to store newly created resumes and to access the resumes that they have created in the past.
+
 ### Title: Add Links to Resume (FOR FUTURE)
 * Priority: 10
 * Unit (Story Points): 2 
 * Description: Allow users to embed hyperlinks to their personal website, LinkedIn profile, GitHub, etc.
+
+    * Task A: Search for the appropriate JS library. <br/>
+    Find a JS library that will automatically embed hyperlinks for websites that appear on the HTML resumes.
+
+    * Task B: Implement Function to Add Links. <br/>
+    Write a function that will detect website links on the HTML resume and embed the hyperlink on the HTML resume.
